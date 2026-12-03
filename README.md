@@ -4,7 +4,6 @@
 **Course:** Introduction to Java Programming  
 **University:** Kigali Independent University (ULK)  
 **Year:** Year 2 – Software Engineering  
-**Group:** Group B
 
 ## Group Members – Roll Numbers
 
